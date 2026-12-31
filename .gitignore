@@ -1,0 +1,6 @@
+node.json
+__pycache__/
+*.pyc
+*.log
+storage/
+agent_workspaces/

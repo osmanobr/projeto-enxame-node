@@ -1,0 +1,23 @@
+{
+  "node_id": "node-windows-1",
+  "coordinator_url": "http://127.0.0.1:8000",
+  "storage_path": "./storage",
+  "local_api_port": 8787,
+  "p2p_enabled": true,
+  "p2p_bind_host": "127.0.0.1",
+  "p2p_port": 8790,
+  "p2p_advertise_url": "",
+  "network": {
+    "download_mbps": 500,
+    "upload_mbps": 100
+  },
+  "roles": [
+    "training",
+    "inference",
+    "agent",
+    "storage"
+  ],
+  "limits": {
+    "max_concurrent_tasks": 1
+  }
+}

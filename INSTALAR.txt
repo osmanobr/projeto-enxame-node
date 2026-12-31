@@ -1,0 +1,43 @@
+Projeto Enxame - pacote do no participante
+============================================
+
+Requisitos:
+- Windows 10/11
+- Python 3.12 instalado e disponivel no comando "python"
+- Internet para instalar dependencias
+
+Passos:
+1. Extraia todo o conteudo deste zip em uma pasta, por exemplo C:\EnxameNode.
+2. Abra o Prompt de Comando nessa pasta e instale as dependencias:
+
+   python -m pip install -r requirements.txt
+
+   Para nos que vao treinar ou inferir modelos, instale tambem:
+
+   python -m pip install torch transformers
+
+3. Instale o no apontando para o coordenador publico:
+
+   install-node.bat --coordinator-url https://enxame.osmano.com.br --node-id meu-no
+
+   Opcionalmente escolha papeis especificos, por exemplo:
+
+   install-node.bat --coordinator-url https://enxame.osmano.com.br --roles storage,training --max-concurrent-tasks 1
+
+4. O instalador cria o atalho de inicio automatico e informa o endereco do painel local.
+   Depois de instalar, use o painel local em http://127.0.0.1:8787/ (ou a porta escolhida).
+
+5. Para usar o agente no VS Code, instale a extensao incluida no pacote:
+
+   code --install-extension extensions\vscode\enxame-agent-0.1.0.vsix
+
+   O daemon local do no precisa estar rodando com o papel "agent" e o modelo Ollama disponivel.
+
+6. Para remover o no instalado:
+
+   uninstall-node.bat
+
+Observacoes:
+- Nenhuma senha do coordenador e necessaria para registrar o no.
+- O arquivo node.json local nao faz parte deste pacote; ele e criado pelo instalador.
+- O pacote publico contem apenas o necessario para o no participante e a extensao VS Code.
